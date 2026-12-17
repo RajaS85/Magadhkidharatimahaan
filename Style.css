@@ -1,0 +1,33 @@
+.chat-box {
+  height: 450px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #f8f9fa;
+}
+
+.msg-card {
+  max-width: 78%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.msg-mine {
+  align-self: flex-end;
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.msg-other {
+  align-self: flex-start;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+}
+
+.msg-meta {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-bottom: 2px;
+}
